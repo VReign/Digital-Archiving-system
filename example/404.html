@@ -1,0 +1,445 @@
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="utf-8" />
+<link rel="apple-touch-icon" sizes="76x76" href="../assets/img/app.png">
+<link rel="icon" type="image/png" href="../assets/img/app.png">
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+<title>
+     Smart Inspection Management System
+</title>
+<meta content='width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0, shrink-to-fit=no' name='viewport' />
+<!--     Fonts and icons     -->
+  <link href="../assets/css/Font.css" rel="stylesheet" />
+<link href="../assets/fonts/fontawesome/css/all.css" rel="stylesheet" />
+<!-- CSS Files -->
+<link href="../assets/css/bootstrap.min.css" rel="stylesheet" />
+<link href="../assets/css/inspectra.css" rel="stylesheet" />
+<link href="../assets/css/inspectra_scss0qw.css" rel="stylesheet" />
+<style>
+
+</style>
+<style></style>
+
+    </head>
+
+    <body class="loginbar">
+      
+      
+        <!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-transparent  navbar-absolute bg-primary ">
+	<div class="container-fluid">
+    <div class="navbar-wrapper">
+			<div class="navbar-toggle">
+				<button type="button" class="navbar-toggler">
+					<span class="navbar-toggler-bar bar1"></span>
+					<span class="navbar-toggler-bar bar2"></span>
+					<span class="navbar-toggler-bar bar3"></span>
+				</button>
+			</div>
+			<img alt="logo" src="../assets/img/dxb.png" style="width: 150px;">
+		</div>
+
+		<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navigation" aria-controls="navigation-index" aria-expanded="false" aria-label="Toggle navigation">
+			<span class="navbar-toggler-bar navbar-kebab"></span>
+			<span class="navbar-toggler-bar navbar-kebab"></span>
+			<span class="navbar-toggler-bar navbar-kebab"></span>
+		</button>
+
+	    <div class="collapse navbar-collapse justify-content-end" id="navigation">
+          <img alt="logo" src="../assets/img/dm.png" style="width: 190px;">
+	    </div>
+	</div>
+</nav>
+<!-- End Navbar -->
+        <div class="wrapper wrapper-full-page ">
+            <main>
+  <header><div id="header-hero"></div></header>
+  <template id="cube-template">
+    <div class="cube">
+      <div class="shadow"></div>
+      <div class="sides">
+        <div class="back"></div>
+        <div class="top"></div>
+        <div class="left"></div>
+        <div class="front"></div>
+        <div class="right"></div>
+        <div class="bottom"></div>
+      </div>
+    </div>
+  </template>
+</main>
+    <div class="full-page login-page section-image" data-image="../assets/img/bg.png">
+          <div class="content">
+            <div class="container">
+                <div class="center col-md-4 ml-auto mr-auto">
+                  <div class="notfound" >
+			<div class="notfound-404">
+				<h1>404</h1>
+			</div>
+			<h6>we are sorry, but the page you requested was not found</h6>
+			<a href="#" class="btn btn-primary">Go Home</a>
+			
+			
+		</div>
+                </div>
+            </div>
+        </div>
+        <footer class="footer" >
+    
+    <div class="container-fluid">
+        
+        <div class="copyright" id="copyright">
+            &copy; <script>document.getElementById('copyright').appendChild(document.createTextNode(new Date().getFullYear()))</script>, Designed by <a href="https://www.invisionapp.com" target="_blank">Tridel Technologies</a>.
+        </div>
+    </div>
+    
+
+
+</footer>
+
+    </div>
+
+          
+        </div>
+        
+            
+
+<!--   Core JS Files   -->
+<script src="../assets/js/core/jquery.min.js" ></script>
+<script src="../assets/js/core/bootstrap.min.js" ></script>
+
+
+
+ <script>
+  'use strict';
+
+var _slicedToArray = function () { function sliceIterator(arr, i) { var _arr = []; var _n = true; var _d = false; var _e = undefined; try { for (var _i = arr[Symbol.iterator](), _s; !(_n = (_s = _i.next()).done); _n = true) { _arr.push(_s.value); if (i && _arr.length === i) break; } } catch (err) { _d = true; _e = err; } finally { try { if (!_n && _i["return"]) _i["return"](); } finally { if (_d) throw _e; } } return _arr; } return function (arr, i) { if (Array.isArray(arr)) { return arr; } else if (Symbol.iterator in Object(arr)) { return sliceIterator(arr, i); } else { throw new TypeError("Invalid attempt to destructure non-iterable instance"); } }; }();
+
+var Strut = {
+  random: function random(e, t) {
+    return Math.random() * (t - e) + e;
+  },
+  arrayRandom: function arrayRandom(e) {
+    return e[Math.floor(Math.random() * e.length)];
+  },
+  interpolate: function interpolate(e, t, n) {
+    return e * (1 - n) + t * n;
+  },
+  rangePosition: function rangePosition(e, t, n) {
+    return (n - e) / (t - e);
+  },
+  clamp: function clamp(e, t, n) {
+    return Math.max(Math.min(e, n), t);
+  },
+  queryArray: function queryArray(e, t) {
+    return t || (t = document.body), Array.prototype.slice.call(t.querySelectorAll(e));
+  },
+  ready: function ready(e) {
+    document.readyState == 'complete' ? e() : document.addEventListener('DOMContentLoaded', e);
+  }
+};
+var reduceMotion = matchMedia("(prefers-reduced-motion)").matches;
+
+{
+  var setState = function setState(state, speed) {
+    return directions.forEach(function (axis) {
+      state[axis] += speed[axis];
+      if (Math.abs(state[axis]) < 360) return;
+      var max = Math.max(state[axis], 360);
+      var min = max == 360 ? Math.abs(state[axis]) : 360;
+      state[axis] = max - min;
+    });
+  };
+
+  var cubeIsHidden = function cubeIsHidden(left) {
+    return left > parentWidth + 30;
+  };
+  var headerIsHidden = false;
+
+  var template = document.getElementById("cube-template");
+
+  var parent = document.getElementById("header-hero");
+  var getParentWidth = function getParentWidth() {
+    return parent.getBoundingClientRect().width;
+  };
+  var parentWidth = getParentWidth();
+  window.addEventListener("resize", function () {
+    return parentWidth = getParentWidth();
+  });
+
+  var directions = ["x", "y"];
+
+  var palette = {
+    white: {
+      color: [255, 255, 255],
+      shading: [160, 190, 218]
+    },
+    orange: {
+      color: [255, 250, 230],
+      shading: [255, 120, 50]
+    },
+    green: {
+      color: [205, 255, 204],
+      shading: [0, 211, 136]
+    }
+  };
+  var setCubeStyles = function setCubeStyles(_ref) {
+    var cube = _ref.cube,
+        size = _ref.size,
+        left = _ref.left,
+        top = _ref.top;
+
+    Object.assign(cube.style, {
+      width: size + 'px',
+      height: size + 'px',
+      left: left + 'px',
+      top: top + 'px'
+    });
+
+    Object.assign(cube.querySelector(".shadow").style, {
+      filter: 'blur(' + Math.round(size * .6) + 'px)',
+      opacity: Math.min(size / 120, .4)
+    });
+  };
+
+  var createCube = function createCube(size) {
+    var fragment = document.importNode(template.content, true);
+    var cube = fragment.querySelector(".cube");
+
+    var state = {
+      x: 0,
+      y: 0
+    };
+
+    var speed = directions.reduce(function (object, axis) {
+      var max = size > sizes.m ? .3 : .6;
+      object[axis] = Strut.random(-max, max);
+      return object;
+    }, {});
+
+    var sides = Strut.queryArray(".sides div", cube).reduce(function (object, side) {
+      object[side.className] = {
+        side: side,
+        hidden: false,
+        rotate: {
+          x: 0,
+          y: 0
+        }
+      };
+      return object;
+    }, {});
+
+    sides.top.rotate.x = 90;
+    sides.bottom.rotate.x = -90;
+    sides.left.rotate.y = -90;
+    sides.right.rotate.y = 90;
+    sides.back.rotate.y = -180;
+
+    return { fragment: fragment, cube: cube, state: state, speed: speed, sides: Object.values(sides) };
+  };
+
+  var sizes = {
+    xs: 15,
+    s: 25,
+    m: 40,
+    l: 100,
+    xl: 120
+  };
+
+  var cubes = [{
+    tint: palette.green,
+    size: sizes.xs,
+    left: 35,
+    top: 465
+  }, {
+    tint: palette.white,
+    size: sizes.s,
+    left: 55,
+    top: 415
+  }, {
+    tint: palette.white,
+    size: sizes.xl,
+    left: 140,
+    top: 400
+  }, {
+    tint: palette.white,
+    size: sizes.m,
+    left: 420,
+    top: 155
+  }, {
+    tint: palette.green,
+    size: sizes.xs,
+    left: 440,
+    top: 280
+  }, {
+    tint: palette.orange,
+    size: sizes.s,
+    left: 480,
+    top: 228
+  }, {
+    tint: palette.white,
+    size: sizes.l,
+    left: 580,
+    top: 255
+  }, {
+    tint: palette.green,
+    size: sizes.s,
+    left: 780,
+    top: 320
+  }, {
+    tint: palette.white,
+    size: sizes.xl,
+    left: 780,
+    top: 120
+  }, {
+    tint: palette.orange,
+    size: sizes.l,
+    left: 900,
+    top: 310
+  }, {
+    tint: palette.green,
+    size: sizes.m,
+    left: 1030,
+    top: 200
+  }].map(function (object) {
+    return Object.assign(createCube(object.size), object);
+  });
+
+  cubes.forEach(setCubeStyles);
+
+  var getDistance = function getDistance(state, rotate) {
+    return directions.reduce(function (object, axis) {
+      object[axis] = Math.abs(state[axis] + rotate[axis]);
+      return object;
+    }, {});
+  };
+
+  var getRotation = function getRotation(state, size, rotate) {
+    var axis = rotate.x ? "Z" : "Y";
+    var direction = rotate.x > 0 ? -1 : 1;
+
+    return '\n      rotateX(' + (state.x + rotate.x) + 'deg)\n      rotate' + axis + '(' + direction * (state.y + rotate.y) + 'deg)\n      translateZ(' + size / 2 + 'px)\n    ';
+  };
+
+  var getShading = function getShading(tint, rotate, distance) {
+    var darken = directions.reduce(function (object, axis) {
+      var delta = distance[axis];
+      var ratio = delta / 180;
+      object[axis] = delta > 180 ? Math.abs(2 - ratio) : ratio;
+      return object;
+    }, {});
+
+    if (rotate.x) darken.y = 0;else {
+      var x = distance.x;
+
+      if (x > 90 && x < 270) directions.forEach(function (axis) {
+        return darken[axis] = 1 - darken[axis];
+      });
+    }
+
+    var alpha = (darken.x + darken.y) / 2;
+    var blend = function blend(value, index) {
+      return Math.round(Strut.interpolate(value, tint.shading[index], alpha));
+    };
+
+    var _tint$color$map = tint.color.map(blend),
+        _tint$color$map2 = _slicedToArray(_tint$color$map, 3),
+        r = _tint$color$map2[0],
+        g = _tint$color$map2[1],
+        b = _tint$color$map2[2];
+
+    return 'rgb(' + r + ', ' + g + ', ' + b + ')';
+  };
+
+  var shouldHide = function shouldHide(rotateX, x, y) {
+    if (rotateX) return x > 90 && x < 270;
+    if (x < 90) return y > 90 && y < 270;
+    if (x < 270) return y < 90;
+    return y > 90 && y < 270;
+  };
+
+  var updateSides = function updateSides(_ref2) {
+    var state = _ref2.state,
+        speed = _ref2.speed,
+        size = _ref2.size,
+        tint = _ref2.tint,
+        sides = _ref2.sides,
+        left = _ref2.left;
+
+    if (headerIsHidden || cubeIsHidden(left)) return;
+
+    var animate = function animate(object) {
+      var side = object.side,
+          rotate = object.rotate,
+          hidden = object.hidden;
+
+      var distance = getDistance(state, rotate);
+
+      if (shouldHide(rotate.x, distance.x, distance.y)) {
+        if (!hidden) {
+          side.hidden = true;
+          object.hidden = true;
+        }
+        return;
+      }
+
+      if (hidden) {
+        side.hidden = false;
+        object.hidden = false;
+      }
+
+      side.style.transform = getRotation(state, size, rotate);
+      side.style.backgroundColor = getShading(tint, rotate, distance);
+    };
+
+    setState(state, speed);
+    sides.forEach(animate);
+  };
+
+  var tick = function tick() {
+    cubes.forEach(updateSides);
+    if (reduceMotion) return;
+    requestAnimationFrame(tick);
+  };
+  var parallaxLimit = document.querySelector("main > header").getBoundingClientRect().height + 80;
+
+  window.addEventListener("scroll", function () {
+    var scroll = window.scrollY;
+    if (scroll < parallaxLimit) {
+      headerIsHidden = false;
+      cubes.forEach(function (_ref3) {
+        var cube = _ref3.cube,
+            speed = _ref3.speed;
+        return cube.style.transform = 'translateY(' + Math.abs(speed.x * .5) * scroll + 'px)';
+      });
+      return;
+    }
+    headerIsHidden = true;
+  });
+
+  // ==========
+  // initialize
+  // ==========
+
+  var container = document.createElement("div");
+  container.className = "cubes";
+  cubes.forEach(function (_ref4) {
+    var fragment = _ref4.fragment;
+    return container.appendChild(fragment);
+  });
+
+  var start = function start() {
+    tick();
+    parent.appendChild(container);
+  };
+
+  'requestIdleCallback' in window ? requestIdleCallback(start) : start();
+}
+
+ </script>      
+
+    </body>
+
+</html>

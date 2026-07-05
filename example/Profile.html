@@ -1,0 +1,686 @@
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="utf-8" />
+<link rel="apple-touch-icon" sizes="76x76" href="../assets/img/app.png">
+<link rel="icon" type="image/png" href="../assets/img/app.png">
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+<title>
+     Smart Inspection Management System
+</title>
+<meta content='width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0, shrink-to-fit=no' name='viewport' />
+<!--     Fonts and icons     -->
+  <link href="../assets/css/Font.css" rel="stylesheet" />
+        <link href="../assets/fonts/fontawesome/css/all.css" rel="stylesheet" />
+       <!-- CSS Files -->
+<link href="../assets/css/bootstrap.min.css" rel="stylesheet" />
+<link href="../assets/css/inspectra.css" rel="stylesheet" />
+<link href="../assets/css/inspectra_scss0qw.css" rel="stylesheet" />
+
+<style>
+ .modal-notices{
+        position: fixed;
+    margin: 0;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    }
+    .tbmodal-content{position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    border-radius: 0;
+    box-shadow: none;}
+  .tbmodal-content  .tbmodal-body{
+        position: absolute;
+    top: 70px;
+    bottom: 60px;
+    width: 100%;
+    font-weight: 300;
+    overflow: auto;
+    padding: 30px;
+    }
+  .tbmodal-content .tbmodal-header {
+        position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    height: 70px;
+    padding: 20px;
+    border: 0;
+    font-size: 1.5em;
+    box-shadow: 0 2px 3px 0 rgba(0, 0, 0, 0.1), 0 2px 2px 0 rgba(0, 0, 0, 0);
+}
+    
+  .tbmodal-content .tbmodal-footer  {
+        position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    height: 60px;
+    padding-right: 20px;
+    padding-left: 20px;
+ 
+    text-align: right;
+    }
+    #noticeModal{background-color: #fff;}
+    #pdf-viewer-mdl-container{height: 100%;}
+</style>
+
+    </head>
+
+    <body class=" sidebar-mini ">
+  
+        <div class="wrapper ">
+          
+            <div class="sidebar" data-color="green">
+    <!--
+       
+    -->
+
+    <div class="logo">
+        <a href="" class="simple-text logo-mini">
+            DM
+        </a>
+
+        <a href="" class="simple-text logo-normal">
+          Smart IMS
+        </a>
+        
+        <div class="navbar-minimize">
+          <button id="minimizeSidebar" class="btn btn-simple btn-icon btn-neutral btn-round">
+              <i class="now-ui-icons text_align-center visible-on-sidebar-regular"></i>
+              <i class="now-ui-icons design_bullet-list-67 visible-on-sidebar-mini"></i>
+          </button>
+  	    </div>
+        
+    </div>
+
+    <div class="sidebar-wrapper">
+        <ul class="nav">
+              <li>
+                    <a href="#"> 
+                        <i class="now-ui-icons design_app"></i>
+                      <p>Dashboard</p>
+                    </a>
+              </li>
+              <li>
+                    <a href="#">
+                      
+                        <i class="now-ui-icons objects_diamond"></i>
+                      
+                      <p>Data Archiving</p>
+                    </a>
+              </li>
+            <li  class="active"  >
+                    <a href="#">
+                        <i class="fa fa-building"></i>
+                      <p>Industries</p>
+                    </a>
+              </li>
+
+        </ul>
+    </div>
+</div>
+
+
+            <div class="main-panel">
+                <div class="left-main-panel">
+                    <div class="wd-left-element">
+                    <h5 class="info-title">EMICOOL LLC</h5>
+                    <div class="ecs-info"><label>ECS FILE NO:</label><h6>ECS980</h6></div>
+                    
+                        <ul class="nav left-info">
+                    <li>
+                    <a href="">
+                      
+                        <i class="now-ui-icons ui-1_calendar-60"></i>
+                      
+                      <p>Date</p>
+                    </a>
+                  
+                    </li> 
+                      <li>
+                    <a href="">
+                      
+                        <i class="now-ui-icons location_pin"></i>
+                      
+                      <p>Location</p>
+                    </a>
+                  
+              </li> 
+                        </ul>
+                    </div>
+                    <div class="wd-left-element">
+                   <table class="elememt-tbl">
+                   <tr>
+                       <td class="tbl-left-elm"><span>Activity</span></td>
+                       <td class="tbl-right-elm"><span>Cooling plant</span></td>
+                   </tr>
+                       <tr>
+                       <td class="tbl-left-elm"><span>Description about Activity</span></td>
+                       <td class="tbl-right-elm"><span>water and air cooling service for dubai city walk area and near carriefour building</span></td>
+                   </tr>
+                <tr>
+                       <td class="tbl-left-elm"><span>Category</span></td>
+                       <td class="tbl-right-elm"><span>A</span></td>
+                   </tr>
+                <tr>
+                       <td class="tbl-left-elm"><span>Owner</span></td>
+                       <td class="tbl-right-elm"><span>Cooling plant</span></td>
+                   </tr>
+                <tr>
+                       <td class="tbl-left-elm"><span>Operator</span></td>
+                       <td class="tbl-right-elm"><span>Cooling plant</span></td>
+                   </tr>
+                 <tr>
+                       <td class="tbl-left-elm"><span>License & Permits</span></td>
+                       <td class="tbl-right-elm"><ul>
+                       <li>EC Permits</li>
+                           <li>WDS Permits</li>
+                       </ul></td>
+                   </tr>
+                   </table>
+
+                    </div>
+                    <div class="wd-left-element">
+                    <div class="loc-map-wd-elem">
+                    
+                    </div>
+                    </div>
+                    
+                </div>
+                <div class="right-main-panel">
+                       <!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-transparent  navbar-absolute bg-primary ">
+	<div class="container-fluid">
+    <div class="navbar-wrapper">
+			<div class="navbar-toggle">
+				<button type="button" class="navbar-toggler">
+					<span class="navbar-toggler-bar bar1"></span>
+					<span class="navbar-toggler-bar bar2"></span>
+					<span class="navbar-toggler-bar bar3"></span>
+				</button>
+			</div>
+			<ul class="nav  mainpanel-hd-list" role="tablist">
+                                <li class="nav-item">
+                                    <a class="nav-link active show " data-toggle="tab" href="#link4" role="tablist">
+                                       Profile
+                                    </a>
+                                </li>
+                                
+                
+                            </ul>
+		</div>
+
+		<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navigation" aria-controls="navigation-index" aria-expanded="false" aria-label="Toggle navigation">
+			<span class="navbar-toggler-bar navbar-kebab"></span>
+			<span class="navbar-toggler-bar navbar-kebab"></span>
+			<span class="navbar-toggler-bar navbar-kebab"></span>
+		</button>
+
+	    <div class="collapse navbar-collapse justify-content-end" id="navigation">
+      
+        
+          <form>
+    <div class="input-group no-border">
+        <input type="text" value="" class="form-control" placeholder="Search...">
+        <div class="input-group-append">
+         <div class="input-group-text">
+           <i class="now-ui-icons ui-1_zoom-bold"></i>
+         </div>
+       </div>
+    </div>
+</form>
+
+<ul class="navbar-nav">
+  <li class="nav-item">
+    <a class="nav-link" href="#pablo">
+      <i class="now-ui-icons media-2_sound-wave"></i>
+      <p>
+        <span class="d-lg-none d-md-block">Stats</span>
+      </p>
+    </a>
+  </li>
+  <li class="nav-item dropdown">
+    <a class="nav-link dropdown-toggle" href="http://example.com" id="navbarDropdownMenuLink" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+      <i class="now-ui-icons location_world"></i>
+      <p>
+        <span class="d-lg-none d-md-block">Some Actions</span>
+      </p>
+    </a>
+    <div class="dropdown-menu dropdown-menu-right" aria-labelledby="navbarDropdownMenuLink">
+      <a class="dropdown-item" href="#">Action</a>
+      <a class="dropdown-item" href="#">Another action</a>
+      <a class="dropdown-item" href="#">Something else here</a>
+    </div>
+  </li>
+
+  <li class="nav-item">
+    <a class="nav-link" href="#pablo">
+      <i class="now-ui-icons users_single-02"></i>
+      <p>
+        <span class="d-lg-none d-md-block">Account</span>
+      </p>
+    </a>
+  </li>
+</ul>
+
+	    </div>
+	</div>
+</nav>
+<!-- End Navbar -->
+                  <div class="panel-header panel-header-sm">
+</div>
+                  <div class="content">                    
+                     <div class="tab-content tab-space">
+                                <div class="tab-pane active show" id="link4">
+                                   <div class="row">
+  <div class="col-md-9">
+
+<div class="card card-chart">
+    <div class="card-header">
+          
+          <h6 class="card-title">Statistics</h6>
+          <div class="dropdown">
+            <button type="button" class="btn btn-round btn-default dropdown-toggle btn-simple btn-icon no-caret" data-toggle="dropdown">
+                <i class="now-ui-icons loader_gear"></i>
+            </button>
+          	<div class="dropdown-menu dropdown-menu-right">
+              <a class="dropdown-item" href="#">Action</a>
+              <a class="dropdown-item" href="#">Another action</a>
+              <a class="dropdown-item" href="#">Something else here</a>
+              <a class="dropdown-item text-danger" href="#">Remove Data</a>
+          	</div>
+		      </div>
+        </div>
+    <div class="card-body">
+       <canvas id="bar-chart2"></canvas>
+    </div>
+    <div class="card-footer ">
+       
+    </div>
+</div>
+
+  </div>
+                                       <div class="col-md-3">
+                        <div class="info-box">
+                                    <span class="info-box-icon"><i class="now-ui-icons business_money-coins"></i></span>
+
+                                    <div class="info-box-content">
+                                      <span class="info-box-text">NOV's</span>
+                                      <span class="info-box-number">41</span>
+                                    </div>
+                                    <!-- /.info-box-content -->
+                                  </div>
+                        <div class="info-box">
+                                    <span class="info-box-icon"><i class="now-ui-icons business_money-coins"></i></span>
+
+                                    <div class="info-box-content">
+                                      <span class="info-box-text">Warnings's</span>
+                                      <span class="info-box-number">41</span>
+                                    </div>
+                                    <!-- /.info-box-content -->
+                                  </div>
+                        <div class="info-box">
+            <span class="info-box-icon"><i class="now-ui-icons business_money-coins"></i></span>
+
+            <div class="info-box-content">
+              <span class="info-box-text">Penalties's</span>
+              <span class="info-box-number">41</span>
+            </div>
+            <!-- /.info-box-content -->
+          </div>
+                        <div class="info-box-total">
+                         <div class="info-box-total-content center">
+                            <img src="../assets/img/total.png" alt="#">
+                          <span class="info-box-text">Total Records</span>
+                          <span class="info-box-number">2041</span>
+                        </div>
+            <!-- /.info-box-content -->
+          </div>
+
+
+  </div>
+</div>
+                                   <div class="row"> 
+                                       <div class="col-md-9 col-lg-9">
+
+<div class="card card-chart">
+    <div class="card-header">
+          
+          <h6 class="card-title">Documents</h6>
+          <div class="year-select">
+                                  
+                                    <select class="selectpicker " data-style="select-with-transition" title="year" data-size="7">
+                                    <option disabled>Choose year</option>
+                                    <option value="2">2015</option>
+                                    <option value="3">2016</option>
+                                    </select>
+                                </div>
+        </div>
+    <div class="card-body ">
+
+            <ul class="nav doc-tab-link" role="tablist">
+                                <li class="nav-item">
+                                    <a class="nav-link  active show" data-toggle="tab" href="#link1" role="tablist">
+                                        Reports
+                                    </a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" data-toggle="tab" href="#link2" role="tablist">
+                                        Warnings
+                                    </a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" data-toggle="tab" href="#link3" role="tablist">
+                                        Permits
+                                    </a>
+                                </li>
+                            </ul>
+                            <div class="tab-content tab-space">
+                                <div class="tab-pane  active show" id="link1">
+                                    <div class="wd-doc-elem">
+                                        <ul class="wd-list clearfix">
+                    <li>
+                      <img src="../assets/img/nov.svg" alt="report Image">
+                      <a class="wd-list-report" href="#" data-toggle="modal" data-target="#noticeModal">Inspection Report</a>
+                      <span class="wd-list-date">23-nov-2018</span>
+                    </li>
+                                            <li>
+                      <img src="../assets/img/nov.svg" alt="report Image">
+                      <a class="wd-list-report" href="#">Inspection Report</a>
+                      <span class="wd-list-date">23-nov-2018</span>
+                    </li>
+                                            <li>
+                      <img src="../assets/img/nov.svg" alt="report Image">
+                      <a class="wd-list-report" href="#">Inspection Report</a>
+                      <span class="wd-list-date">23-nov-2018</span>
+                    </li>
+                                            <li>
+                      <img src="../assets/img/nov.svg" alt="report Image">
+                      <a class="wd-list-report" href="#">Inspection Report</a>
+                      <span class="wd-list-date">23-nov-2018</span>
+                    </li><li>
+                      <img src="../assets/img/nov.svg" alt="report Image">
+                      <a class="wd-list-report" href="#">Inspection Report</a>
+                      <span class="wd-list-date">23-nov-2018</span>
+                    </li><li>
+                      <img src="../assets/img/nov.svg" alt="report Image">
+                      <a class="wd-list-report" href="#">Inspection Report</a>
+                      <span class="wd-list-date">23-nov-2018</span>
+                    </li><li>
+                      <img src="../assets/img/nov.svg" alt="report Image">
+                      <a class="wd-list-report" href="#">Inspection Report</a>
+                      <span class="wd-list-date">23-nov-2018</span>
+                    </li>
+                  </ul>
+                                    
+                                    </div>
+
+                                   </div>
+                                <div class="tab-pane" id="link2">
+                                  </div>
+                                <div class="tab-pane" id="link3">
+                                   </div>
+                            </div>
+        
+
+        
+    </div>
+    <div class="card-footer ">
+       
+    </div>
+</div>
+
+  </div>
+                                   <div class="col-md-3 col-l9-3">
+
+<div class="card card-timeline card-plain">
+    <div class="card-header">
+          
+          <h6 class="card-title">Time Lines</h6>
+          <div class="year-select">
+                                  
+                                    <label id="gag">2018</label>
+                                </div>
+        </div>
+    <div class="card-body">
+        <ul class="timeline timeline-simple">
+    <li class="timeline-inverted">
+        <div class="timeline-badge danger">
+            <i class="now-ui-icons objects_planet"></i>
+        </div>
+        <div class="timeline-panel">
+            <div class="timeline-heading">
+                <span class="badge badge-danger">01 Nov 2018</span>
+            </div>
+            <div class="timeline-body">
+                <table class="elememt-tbl">
+                   <tbody><tr>
+                       <td class="tbl-left-elm"><span>Inspector</span></td>
+                       <td class="tbl-right-elm"><span>Jhon</span></td>
+                   </tr>
+                <tr>
+                       <td class="tbl-left-elm"><span>Time</span></td>
+                       <td class="tbl-right-elm"><span>9AM-10AM</span></td>
+                   </tr></table>
+            </div>
+            </h6>
+      </div>
+    </li>
+    <li class="timeline-inverted">
+        <div class="timeline-badge success">
+            <i class="now-ui-icons shopping_tag-content"></i>
+        </div>
+        <div class="timeline-panel">
+            <div class="timeline-heading">
+              <span class="badge badge-success">23 OCT 2018</span>
+            </div>
+            <div class="timeline-body">
+                <table class="elememt-tbl">
+                   <tbody><tr>
+                       <td class="tbl-left-elm"><span>Inspector</span></td>
+                       <td class="tbl-right-elm"><span>Jhon</span></td>
+                   </tr>
+                <tr>
+                       <td class="tbl-left-elm"><span>Time</span></td>
+                       <td class="tbl-right-elm"><span>9AM-10AM</span></td>
+                   </tr></table>
+                    </div>
+        </div>
+    </li>
+    <li class="timeline-inverted">
+        <div class="timeline-badge info">
+            <i class="now-ui-icons shopping_delivery-fast"></i>
+        </div>
+        <div class="timeline-panel">
+            <div class="timeline-heading">
+                <span class="badge badge-info">23 OCT 2018</span>
+            </div>
+            <div class="timeline-body">
+                <table class="elememt-tbl">
+                   <tbody><tr>
+                       <td class="tbl-left-elm"><span>Inspector</span></td>
+                       <td class="tbl-right-elm"><span>Jhon</span></td>
+                   </tr>
+                <tr>
+                       <td class="tbl-left-elm"><span>Time</span></td>
+                       <td class="tbl-right-elm"><span>9AM-10AM</span></td>
+                   </tr></table>
+            </div>
+            <div class="timeline-footer">
+              
+            </div>
+        </div>
+    </li>
+</ul>
+
+    </div>
+    <div class="card-footer ">
+       
+    </div>
+</div>
+
+  </div>
+                                   </div>
+                                </div>
+                                      
+                   </div> 
+                      
+                  </div>
+                </div>
+             </div>
+          
+        </div>
+        
+            <div class="fixed-plugin">
+    <div class="dropdown show-dropdown">
+        <a href="#" data-toggle="dropdown">
+        <i class="fa fa-cog fa-2x"> </i>
+        </a>
+        <ul class="dropdown-menu">
+			<li class="header-title"> Sidebar Background</li>
+            <li class="adjustments-line">
+                <a href="javascript:void(0)" class="switch-trigger background-color">
+                    <div class="badge-colors text-center">
+						<span class="badge filter badge-yellow" data-color="yellow"></span>
+                        <span class="badge filter badge-blue" data-color="blue"></span>
+                        <span class="badge filter badge-green" data-color="green"></span>
+                        <span class="badge filter badge-orange active" data-color="orange"></span>
+                        <span class="badge filter badge-red" data-color="red"></span>
+                    </div>
+                    <div class="clearfix"></div>
+                </a>
+            </li>
+
+            
+            <li class="header-title">
+                Sidebar Mini
+            </li>
+            <li class="adjustments-line">
+
+              <div class="togglebutton switch-sidebar-mini">
+                <span class="label-switch">OFF</span>
+                <input type="checkbox" name="checkbox" checked class="bootstrap-switch"
+                  data-on-label=""
+                  data-off-label=""
+                  />
+                <span class="label-switch label-right">ON</span>
+              </div>
+            </li>
+        </ul>
+    </div>
+</div>
+     <!-- notice modal -->
+                        <div class="modal fade" id="noticeModals" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+                    	  <div class="modal-notices" >
+                    	    <div class="modal-contents">
+                    	      <div class="modal-headers">
+
+                    	        <button type="button" class="close" data-dismiss="modal" aria-hidden="true" onclick=" ">
+                    				<i class="now-ui-icons ui-1_simple-remove"></i>
+                    			</button>
+                    	        <h5 class="modal-title" id="myModalLabel">data archive</h5>
+                    	      </div>
+                    	      <div class="modal-body">
+                    	        
+                    	      <div class="modal-footer">
+                    	            <button type="button" class="btn btn-info  pull-right" data-dismiss="modal">delete</button>
+                    	        <button type="button" class="btn btn-info pull-left" data-dismiss="modal">edit</button>
+                    	     
+                              </div>
+                    	    </div>
+                    	  </div>
+                    	</div></div>
+                        <!-- end notice modal -->
+         <div id="noticeModal"
+     class="modal animated bounceIn"
+     tabindex="-1"
+     role="dialog"
+     aria-labelledby="myModalLabel"
+     aria-hidden="true">
+  <!-- dialog -->
+  <div class="modal-notices">
+
+    <!-- content -->
+    <div class="tbmodal-content">
+
+      <!-- header -->
+      <div class="tbmodal-header">
+          <button aria-hidden="true" class="close" data-dismiss="modal" type="button">
+                                                   <i class="now-ui-icons ui-1_simple-remove"></i>
+                                                </button>
+        <a href="#">
+                           <span>Statistics</span>
+                            </a>
+      </div>
+      <!-- header -->
+      <!-- body -->
+      <div class="tbmodal-body">
+        <div id="pdf-viewer-mdl-container">
+                                <div id="pdf-viewer-mdl" style="height: 100%"></div></div>
+                    	    
+      </div>
+      <!-- body -->
+
+    <div class="tbmodal-footer">
+    <button type="button" class="btn btn-info  pull-right" data-dismiss="modal">delete</button>
+                    	        <button type="button" class="btn btn-info pull-left" data-dismiss="modal">edit</button>
+                    	     
+    </div>
+
+    </div>
+    <!-- content -->
+
+  </div></div>
+<!--   Core JS Files   -->
+<script src="../assets/js/core/jquery.min.js" ></script>
+<script src="../assets/js/core/popper.min.js" ></script>
+
+
+<script src="../assets/js/core/bootstrap.min.js" ></script>
+
+
+<script src="../assets/js/plugins/perfect-scrollbar.jquery.min.js" ></script>
+
+<script src="../assets/js/plugins/moment.min.js"></script>
+          <script src="../assets/js/plugins/chartjs.min.js"></script>
+
+<!--other plugins-->
+<script src="../assets/js/plugins/bootstrap-switch.js"></script>
+<script src="../assets/js/plugins/pdfobject.min.js"></script>
+<script src="../assets/js/plugins/sweetalert2.min.js"></script>
+<script src="../assets/js/plugins/bootstrap-selectpicker.js" ></script>
+
+<script src="../assets/js/plugins/bootstrap-datetimepicker.js"></script>
+
+<script src="../assets/js/plugins/jquery.dataTables.min.js"></script>
+
+<script src="../assets/js/plugins/bootstrap-tagsinput.js"></script>
+
+<script src="../assets/js/plugins/nouislider.min.js" ></script>
+<!--  Notifications Plugin    -->
+        <script src="../assets/js/plugins/bootstrap-notify.js"></script>
+<!-- minified --><script src="../assets/js/inspectra.js" type="text/javascript"></script>
+        <!-- minified --><script src="../assets/js/inspectrascjss0aq.js" type="text/javascript"></script>
+        <!-- minified --><script src="../assets/js/UI.js" type="text/javascript"></script>
+        
+<script>
+  $(document).ready(function(){
+    // initialise Datetimepicker and Sliders
+    demo.initDateTimePicker();
+     demo.initprofileArchivecharts();
+    if($('.slider').length != 0){
+      demo.initSliders();
+    }
+  });
+</script> 
+<script>
+PDFObject.embed("../assets/dx.pdf", "#pdf-viewer-mdl");
+</script>
+    </body>
+
+</html>
